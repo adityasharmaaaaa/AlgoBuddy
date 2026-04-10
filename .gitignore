@@ -1,0 +1,12 @@
+venv/
+env/
+
+__pycache__/
+*.pyc
+
+.env
+
+problem_embeddings.npz
+
+# Mac OS junk files
+.DS_Store
